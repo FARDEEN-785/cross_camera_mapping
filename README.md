@@ -7,7 +7,7 @@ Given two videos from different angles (`broadcast.mp4` and `tacticam.mp4`), the
 
 # Task Summary
 
-- Detected players using a custom fine-tuned YOLOv11 model(The model which was given)
+- Detected players using a custom fine-tuned YOLOv11 model
 - Cropped player images from both videos
 - Extracted visual features using the CLIP vision encoder
 - Matched players across cameras using cosine similarity on CLIP embeddings
@@ -30,4 +30,5 @@ cross_camera_mapping/
    tacticam.pt
 
   
+
 
